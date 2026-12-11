@@ -1,5 +1,5 @@
 sentence=(input("enter the sentence:"))
-words=sentence.split()
+words=sentence.lower().split()
 counts={}
 for w in words:
     if w in counts:
