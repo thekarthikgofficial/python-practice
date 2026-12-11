@@ -1,5 +1,11 @@
-n=int(input("enter your number:"))
-fact=1
-for i in range(1,1+n):
-    fact=fact*i
-print(fact)
+try:
+    n = int(input("Enter a number: "))
+    if n < 0:
+        print("Factorial is not defined for negative numbers")
+    else:
+        fact = 1
+        for i in range(1, n + 1):
+            fact = fact * i
+        print("Factorial of", n, "is", fact)
+except ValueError:
+    print("Please enter a valid whole number")

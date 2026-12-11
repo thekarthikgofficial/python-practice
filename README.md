@@ -1,21 +1,22 @@
 # Python Practice
 
 A collection of small Python programs I wrote while learning the basics of Python.
+Each program takes input from the user and has basic input validation.
 
 ## Programs
 
 | File | What it does |
 |------|--------------|
 | `Dictionary.py` | Basic dictionary operations |
-| `Prime_numbers.py` | Prime number program |
-| `count_vowels.py` | Counts the vowels in a string |
+| `Prime_numbers.py` | Checks whether a number is prime |
+| `count_vowels.py` | Counts the vowels in a word |
 | `factorial.py` | Finds the factorial of a number |
-| `find Even and odd.py` | Checks whether a number is even or odd |
-| `largest number.py` | Finds the largest number |
-| `reverse character.py` | Reverses the characters of a string |
-| `sum_and_average.py` | Calculates the sum and average of numbers |
+| `even_odd.py` | Checks whether a number is even or odd |
+| `largest_number.py` | Finds the largest of three numbers |
+| `reverse_text.py` | Reverses the characters of a string |
+| `sum_and_average.py` | Calculates the sum, average, maximum and minimum of numbers |
 | `table.py` | Prints a multiplication table |
-| `word_counter.py` | Counts the words in a text |
+| `word_counter.py` | Counts how many times each word appears in a sentence |
 
 ## How to Run
 
